@@ -1,4 +1,4 @@
-`Configure file like:
+Configure file like:
 
 [config]
 mryu.tunnel1.input=Input-Java-Tail
@@ -60,4 +60,4 @@ fileds_add=[
 
 [Event-TextLine]
 class=com.mryu.flune.event.TextLineEvent
-fileds=[{"name":"text", "col":1, "type":"string"}]`
+fileds=[{"name":"text", "col":1, "type":"string"}]
