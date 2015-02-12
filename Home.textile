@@ -3,3 +3,9 @@ config file: data-flume-engine\src\main\resources\logtail-console-config.ini
 #At Least JDK 7
 
 !https://github.com/yuqinghua/Data-Stream-Engine/blob/master/data-flume-engine/src/main/resources/tunnel.png?raw=true!
+
+#It's Fast
+!https://github.com/yuqinghua/Data-Stream-Engine/blob/master/data-flume-engine/src/main/resources/fast.png?raw=true!
+
+#It's Light
+!https://github.com/yuqinghua/Data-Stream-Engine/blob/master/data-flume-engine/src/main/resources/light.png?raw=true!
